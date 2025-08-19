@@ -1,0 +1,12 @@
+moviepy==1.0.3
+dlib-bin
+tensorflow==2.19.0
+ffmpeg-python 
+pydub
+opencv-python-headless
+pandas
+openai-whisper
+scikit-learn
+matplotlib
+seaborn
+gdown
